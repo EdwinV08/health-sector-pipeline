@@ -1,0 +1,62 @@
+# Configuración del Pipeline de Análisis Sector Salud
+
+# Configuración de Scraping
+scraping:
+  days_back: 7  # Días hacia atrás para buscar noticias
+  rate_limit_seconds: 2  # Espera entre requests
+  max_news_per_source: 20
+  timeout_seconds: 10
+
+# Fuentes prioritarias
+sources:
+  official:
+    - name: ADRES
+      weight: 1.0  # Mayor peso en análisis
+    - name: MinSalud
+      weight: 1.0
+    - name: INVIMA
+      weight: 0.9
+  
+  media:
+    - name: Consultor Salud
+      weight: 0.8
+    - name: La República
+      weight: 0.7
+
+# Configuración de Análisis
+analysis:
+  min_keywords_per_axis: 2  # Mínimo de palabras clave para clasificar en un eje
+  
+  # Pesos de impacto
+  impact_weights:
+    alto_negativo: 1.0
+    alto_positivo: 0.9
+    moderado: 0.5
+    bajo: 0.2
+
+# Configuración de Reportes
+reports:
+  format: PDF
+  page_size: letter  # letter o A4
+  include_statistics: true
+  include_recommendations: true
+  max_news_per_axis: 3  # Máximo de noticias destacadas por eje en el reporte
+
+# Programación automática
+schedule:
+  enabled: false
+  frequency: daily  # daily, weekly
+  time: "08:00"  # HH:MM formato 24h
+  
+# Paths
+paths:
+  data_raw: data/raw
+  data_processed: data/processed
+  output_reports: output/reports
+  prompts: prompts
+
+# Logging
+logging:
+  level: INFO  # DEBUG, INFO, WARNING, ERROR
+  file: pipeline.log
+  console: true

@@ -1,0 +1,167 @@
+{
+  "analyzed_at": "2025-11-27T06:38:39.781006",
+  "statistics": {
+    "total": 10,
+    "by_axis": {
+      "general": 10
+    },
+    "by_impact": {
+      "bajo": 9,
+      "alto_negativo": 1
+    },
+    "high_priority": [
+      {
+        "title": "Asocapitales alerta colapso por crisis de la Nueva EPS y exige plan de choque inmediato",
+        "source": "Consultor Salud",
+        "impact": "alto_negativo",
+        "axes": [
+          "general"
+        ]
+      }
+    ]
+  },
+  "news": [
+    {
+      "title": "AFIDRO y PROESA presentan tres rutas urgentes para recuperar el acceso, el financiamiento y la regulación del sistema de salud",
+      "url": "https://consultorsalud.com/ruta-salud-afidro-proesa-propuestas-colombia/",
+      "date": "2025-11-26",
+      "summary": "<p><img src=\"https://consultorsalud.com/wp-content/uploads/2025/11/AFIDRO-y-PROESA-presentan-tres-rutas-urgentes-para-recuperar-el-acceso-el-financiamiento-y-la-regulacion-del-sistema-de-salud.jpg\" /></p>AFIDRO y PROESA presentan propuestas urgentes para estabilizar el sistema de salud, mejorar acce",
+      "source": "Consultor Salud",
+      "category": "general",
+      "axes": [
+        "general"
+      ],
+      "impact_level": "bajo",
+      "key_numbers": [],
+      "insight": "Información de contexto sobre general sin impacto material inmediato."
+    },
+    {
+      "title": "“La situación de salud es caótica”: Valle del Cauca alerta colapso en atención, sin redes contratadas y con pacientes sin medicamentos",
+      "url": "https://consultorsalud.com/situacion-salud-caotica-valle-del-cauca/",
+      "date": "2025-11-26",
+      "summary": "<p><img src=\"https://consultorsalud.com/wp-content/uploads/2025/11/La-situacion-de-salud-es-caotica-Valle-del-Cauca-alerta-colapso-en-atencion-sin-redes-contratadas-y-con-pacientes-sin-medicamentos.jpg\" /></p>El Valle del Cauca encendió las alarmas por el deterioro acelerado de la atención en salud,",
+      "source": "Consultor Salud",
+      "category": "general",
+      "axes": [
+        "general"
+      ],
+      "impact_level": "bajo",
+      "key_numbers": [],
+      "insight": "Información de contexto sobre general sin impacto material inmediato."
+    },
+    {
+      "title": "Sobrepeso infantil llega al 25% en Europa mientras el uso de pantallas alcanza niveles críticos, advierte COSI",
+      "url": "https://consultorsalud.com/sobrepeso-infantil-llega-al-25-en-europa/",
+      "date": "2025-11-26",
+      "summary": "<p><img src=\"https://consultorsalud.com/wp-content/uploads/2025/11/Europa-registra-25-de-sobrepeso-infantil-nuevo-reporte-COSI-alerta-por-cifras-persistentes.jpg\" /></p>Un nuevo reporte del COSI confirma que el exceso de peso infantil se mantiene como un problema crítico en Europa, donde uno de cada",
+      "source": "Consultor Salud",
+      "category": "general",
+      "axes": [
+        "general"
+      ],
+      "impact_level": "bajo",
+      "key_numbers": [
+        "25%"
+      ],
+      "insight": "Información de contexto sobre general sin impacto material inmediato."
+    },
+    {
+      "title": "Corte Constitucional publica guía jurisprudencial para fortalecer la protección frente a la violencia contra la mujer",
+      "url": "https://consultorsalud.com/corte-guia-jurisprudencial-violencia-mujer/",
+      "date": "2025-11-26",
+      "summary": "<p><img src=\"https://consultorsalud.com/wp-content/uploads/2025/11/Corte-Constitucional-publica-guia-jurisprudencial-para-fortalecer-la-proteccion-frente-a-la-violencia-contra-la-mujer.jpg\" /></p>La Corte Constitucional presenta una guía jurisprudencial sobre violencia contra la mujer con herramient",
+      "source": "Consultor Salud",
+      "category": "general",
+      "axes": [
+        "general"
+      ],
+      "impact_level": "bajo",
+      "key_numbers": [],
+      "insight": "Información de contexto sobre general sin impacto material inmediato."
+    },
+    {
+      "title": "Consejo de Estado niega la aclaración solicitada por el Gobierno y mantiene suspendido el Decreto 0858 de 2025",
+      "url": "https://consultorsalud.com/consejo-de-estado-decreto-0858-de-2025/",
+      "date": "2025-11-26",
+      "summary": "<p><img src=\"https://consultorsalud.com/wp-content/uploads/2025/11/Consejo-de-Estado-niega-la-aclaracion-solicitada-por-el-Gobierno-y-mantiene-suspendido-el-Decreto-0858-de-2025.jpg\" /></p>La suspensión provisional del Decreto 0858 quedó ratificada sin aclaraciones adicionales, luego de que el Conse",
+      "source": "Consultor Salud",
+      "category": "general",
+      "axes": [
+        "general"
+      ],
+      "impact_level": "bajo",
+      "key_numbers": [],
+      "insight": "Información de contexto sobre general sin impacto material inmediato."
+    },
+    {
+      "title": "Asocapitales alerta colapso por crisis de la Nueva EPS y exige plan de choque inmediato",
+      "url": "https://consultorsalud.com/asocapitales-alerta-colapso-crisis-nueva-eps/",
+      "date": "2025-11-26",
+      "summary": "<p><img src=\"https://consultorsalud.com/wp-content/uploads/2025/11/Ciudades-capitales-alertan-colapso-por-crisis-de-la-Nueva-EPS-y-exigen-plan-de-choque-inmediato.jpg\" /></p>Las ciudades capitales advirtieron que la crisis de la Nueva EPS alcanzó un punto crítico que compromete la continuidad de los",
+      "source": "Consultor Salud",
+      "category": "general",
+      "axes": [
+        "general"
+      ],
+      "impact_level": "alto_negativo",
+      "key_numbers": [],
+      "insight": "Alerta: Esta noticia indica un deterioro importante en general. Requiere acción inmediata."
+    },
+    {
+      "title": "Entrega de 20 ambulancias fortalece la red de servicios en el Atlántico: Minsalud destacan impacto en 18 municipios",
+      "url": "https://consultorsalud.com/entrega-de-20-ambulancias-atlantico-minsalud/",
+      "date": "2025-11-26",
+      "summary": "<p><img src=\"https://consultorsalud.com/wp-content/uploads/2025/11/Entrega-de-20-ambulancias-fortalece-la-red-de-servicios-en-el-Atlantico-Minsalud-destacan-impacto-en-18-municipios.jpg\" /></p>La red hospitalaria del Atlántico recibió un refuerzo crucial con la entrega oficial de 20 ambulancias asis",
+      "source": "Consultor Salud",
+      "category": "general",
+      "axes": [
+        "general"
+      ],
+      "impact_level": "bajo",
+      "key_numbers": [],
+      "insight": "Información de contexto sobre general sin impacto material inmediato."
+    },
+    {
+      "title": "Procuraduría inspecciona a Mallamás EPS y Emssanar EPS para verificar la prestación de servicios de salud a más de dos millones de afiliados",
+      "url": "https://consultorsalud.com/procuraduria-inspeccion-eps-narino-colombia/",
+      "date": "2025-11-25",
+      "summary": "<p><img src=\"https://consultorsalud.com/wp-content/uploads/2025/11/Procuraduria-inspecciona-a-Mallamas-EPS-y-Emssanar-EPS-para-verificar-la-prestacion-de-servicios-de-salud-a-mas-de-dos-millones-de-afiliados.jpg\" /></p>La Procuraduría inspeccionó a Mallamás y Emssanar EPS para verificar riesgos oper",
+      "source": "Consultor Salud",
+      "category": "general",
+      "axes": [
+        "general"
+      ],
+      "impact_level": "bajo",
+      "key_numbers": [],
+      "insight": "Información de contexto sobre general sin impacto material inmediato."
+    },
+    {
+      "title": "Minsalud sostiene que los cierres de IPS en 2025 responden a decisiones autónomas de los prestadores",
+      "url": "https://consultorsalud.com/cierres-ips-2025-minsalud-prestadores-unips/",
+      "date": "2025-11-25",
+      "summary": "<p><img src=\"https://consultorsalud.com/wp-content/uploads/2025/11/Minsalud-sostiene-que-los-cierres-de-IPS-en-2025-responden-a-decisiones-autonomas-de-los-prestadores.jpg\" /></p>El Minsalud aclara que los cierres de IPS y servicios en 2025 obedecen a decisiones operativas de prestadores y no a dire",
+      "source": "Consultor Salud",
+      "category": "general",
+      "axes": [
+        "general"
+      ],
+      "impact_level": "bajo",
+      "key_numbers": [],
+      "insight": "Información de contexto sobre general sin impacto material inmediato."
+    },
+    {
+      "title": "Discapacidad y envejecimiento, estudio regional expone patrones críticos para los sistemas de cuidado",
+      "url": "https://consultorsalud.com/discapacidad-y-envejecimiento-sistemas-cuidado/",
+      "date": "2025-11-25",
+      "summary": "<p><img src=\"https://consultorsalud.com/wp-content/uploads/2025/11/Discapacidad-y-envejecimiento-estudio-regional-expone-patrones-criticos-para-los-sistemas-de-cuidado-1.jpg\" /></p>Estudio regional revela fuertes desigualdades en la dependencia funcional de adultos mayores en América Latina y sus re",
+      "source": "Consultor Salud",
+      "category": "general",
+      "axes": [
+        "general"
+      ],
+      "impact_level": "bajo",
+      "key_numbers": [],
+      "insight": "Información de contexto sobre general sin impacto material inmediato."
+    }
+  ]
+}

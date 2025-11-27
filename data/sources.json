@@ -1,0 +1,42 @@
+{
+  "official_sources": [
+    {
+      "name": "ADRES",
+      "url": "https://www.adres.gov.co/sala-de-prensa",
+      "category": "flujo_recursos",
+      "priority": "alta"
+    },
+    {
+      "name": "MinSalud",
+      "url": "https://www.minsalud.gov.co",
+      "category": "regulacion",
+      "priority": "alta"
+    },
+    {
+      "name": "INVIMA",
+      "url": "https://www.invima.gov.co",
+      "category": "acceso_terapias",
+      "priority": "alta"
+    }
+  ],
+  "media_sources": [
+    {
+      "name": "Consultor Salud",
+      "url": "https://consultorsalud.com/",
+      "rss": "https://consultorsalud.com/feed/",
+      "category": "general"
+    },
+    {
+      "name": "La República",
+      "url": "https://www.larepublica.co/economia",
+      "category": "flujo_recursos"
+    }
+  ],
+  "regulatory_sources": [
+    {
+      "name": "SIC",
+      "url": "https://sedeelectronica.sic.gov.co",
+      "category": "regulacion_precios"
+    }
+  ]
+}
